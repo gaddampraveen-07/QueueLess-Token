@@ -1,0 +1,23 @@
+{
+  "name": "queueless",
+  "version": "1.0.0",
+  "description": "QueueLess – Smart Token Management for Small Businesses",
+  "private": true,
+  "scripts": {
+    "start": "node server/src/server.js",
+    "seed": "node server/src/seed.js",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "queueless",
+    "token-management",
+    "queue-management",
+    "multi-tenant",
+    "real-time",
+    "mern"
+  ],
+  "author": "QueueLess Team",
+  "license": "MIT"
+}
