@@ -23,9 +23,10 @@ const startServer = async () => {
 
     const io = new Server(server, {
       cors: {
-        origin: '*',
-        methods: ['GET', 'POST', 'PUT', 'DELETE']
-      }
+  origin: 'https://queue-less-token.vercel.app',
+  methods: ['GET', 'POST', 'PUT', 'DELETE'],
+  credentials: true
+}
     });
 
     // 4. Initialize Socket.IO rooms & events
